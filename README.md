@@ -79,8 +79,8 @@ update public.profiles set role = 'admin' where email = 'admin@example.com';
 
 | Role  | Email | Password |
 |-------|-------|----------|
-| User  | _____ | _____    |
-| Admin | _____ | _____    |
+| User | rabia@zulfi.com | 123456 |
+| Admin | admin@test.com | 098765 |
 
 ## Database Schema Overview
 
